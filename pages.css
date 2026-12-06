@@ -188,6 +188,7 @@
 .post-card { padding-top: 18px; border-top: 1px solid var(--line); }
 .post-card figure { margin: 0 0 14px; }
 .post-card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.post-card img[src="PeterBlay.jpg"] { object-fit: contain; }
 .post-card time { color: var(--ochre); font-size: 13px; font-weight: 600; letter-spacing: .04em; }
 .post-card h3 { margin: 6px 0 8px; color: var(--forest); font-size: 22px; }
 .post-card p { margin: 0; font-size: 15px; }
